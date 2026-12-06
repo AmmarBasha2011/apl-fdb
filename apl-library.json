@@ -1,0 +1,20 @@
+{
+  "name": "fdb",
+  "package": "fdb",
+  "version": "1.0.0",
+  "title": "مكتبة fdb — مكتبة fdb للغة APL للغة APL",
+  "description": "مكتبة fdb للغة APL. كلمات عربية للغة APL تلف حزمة fdb.",
+  "entry": "fdb_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fdb"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fdb"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fdb"
+}
